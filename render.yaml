@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: pagoyo-backend
+    env: node
+    plan: free
+    autoDeploy: true
+    rootDir: backend
+    buildCommand: npm install --include=dev
+    startCommand: npm run start
+    envVars:
+      - key: PORT
+        value: 3001
+

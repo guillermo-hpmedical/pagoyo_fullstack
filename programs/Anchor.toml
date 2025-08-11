@@ -1,0 +1,7 @@
+[provider]
+cluster = "localnet"
+wallet = "~/.config/solana/id.json"
+
+[programs.localnet]
+pagoyo_vault = "VaulT11111111111111111111111111111111111"
+pagoyo_exchange = "Exch111111111111111111111111111111111111"

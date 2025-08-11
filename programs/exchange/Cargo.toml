@@ -1,0 +1,11 @@
+[package]
+name = "pagoyo_exchange"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "pagoyo_exchange"
+crate-type = ["cdylib", "lib"]
+
+[dependencies]
+anchor-lang = { version = "0.29.0", features = ["init-if-needed"] }
