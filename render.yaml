@@ -5,9 +5,8 @@ services:
     plan: free
     autoDeploy: true
     rootDir: backend
-    buildCommand: npm install --include=dev
+    buildCommand: npm install && npm run build
     startCommand: npm run start
     envVars:
       - key: PORT
         value: 3001
-
